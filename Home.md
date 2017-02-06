@@ -1,0 +1,4 @@
+#Welcome to the SpaceFarer Changelog collection
+
+Here all changelogs for Major, minor and patch builds will be gathered.
+The latest changelog will almost certainly be under construction as each change is logged when it is commited
