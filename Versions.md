@@ -8,3 +8,4 @@ _Versions are sorted from newest to oldest. The topmost one will always be the p
 
 ##Fixes
 * Fixed positioning of the gui
+* GUI Is now able to warn the player for dangers (If fuel reaches lower than 10 it will highlight the fuel info)
