@@ -3,6 +3,7 @@ _Versions are sorted from newest to oldest. The topmost one will always be the p
 #Version 0.0.2
 ##Added
 + Added fuel for player, if the fuel tank reaches zero you will be unable to move
++ Added Space Stations that the Player can enter and leave
 
 ##Removed
 
