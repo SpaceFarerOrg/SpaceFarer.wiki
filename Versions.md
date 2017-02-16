@@ -1,6 +1,6 @@
 _Versions are sorted from newest to oldest. The topmost one will always be the patch, minor or major we are currently working on_
 
-#Version 0.0.4
+#Version 0.0.4 (WIP)
 
 ##Added
 + Added Splash Screens! Yes, they are a bit annoying but we demand that you see our logo and SFML's (also they're skip-able)
