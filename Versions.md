@@ -4,7 +4,7 @@ _Versions are sorted from newest to oldest. The topmost one will always be the p
 
 ##Added
 + Added Splash Screens! Yes, they are a bit annoying but we demand that you see our logo and SFML's (also they're skip-able)
-+ Added Health to player's ship. This is represented by the latest technology in hp-displaying (it changes color)
++ Added Health to player's ship. This is created with the latest technology in hp-displaying (it changes color)
 
 ##Fixes
 * Asteroids now spawn with a randomized velocity
