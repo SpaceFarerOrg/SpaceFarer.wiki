@@ -1,5 +1,15 @@
 _Versions are sorted from newest to oldest. The topmost one will always be the patch, minor or major we are currently working on_
 
+#Version 0.0.4
+
+##Added
++ Added Splash Screens! Yes, they are a bit annoying but we demand that you see our logo and SFML's (also they're skip-able)
++ Added Health to player's ship. This is represented by the latest technology in hp-displaying (it changes color)
+
+##Fixes
+* Asteroids now spawn with a randomized velocity
+
+
 #Version 0.0.3
 
 ##Fixes
